@@ -48,4 +48,4 @@ cd Build/Ninja/Debug
 ctest -C Debug -V
 ```
 
-Deploy and test **commands** can be found in _DeployAndTest.sh_ or _DeployAndTest.bat_.
+Deploy and test **commands** can be found in _Examples/DeployAndTest.sh_ or __Examples/DeployAndTest.bat_.
