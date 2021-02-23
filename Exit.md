@@ -1,3 +1,4 @@
+# UTH::Exit
 UTH::Exit is the resulted **int** from all run unit tests.
 This variable should be used as the **return value** of your **main** in order to be combined with your _CI_ (continuous integration) tools (ex: cmake) as follow:
 
@@ -19,3 +20,5 @@ If you run multiple tests at the same time and one of them fails, by _default_, 
 
 // code
 ```
+
+#UTH::localExit
