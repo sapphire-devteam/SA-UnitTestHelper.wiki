@@ -6,7 +6,7 @@ int main()
 {
     // run tests.
 
-    return UTH::Exit;
+    return UTH::exit;
 }
 ```
 
