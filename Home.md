@@ -44,7 +44,7 @@ int main()
     UTH_SFUNC_TEST(MyClass::StaticMethod, i, j)
     UTH_OP_TEST(c1, ==, c1)
 
-    return UTH::Exit;
+    return UTH::exit;
 }
 ```
 Output in **default** _verbosity_ level:
