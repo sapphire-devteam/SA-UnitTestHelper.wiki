@@ -23,7 +23,7 @@ UTH_SFUNC_TEST(c1, MyFunc)
 ```
 Output in **default** _verbosity_:
 ```
-Test: c1.MyFunc() -- l:<line>:
+[UTH] Test: c1.MyFunc() -- l:<line>:
 Success
 ```
 
@@ -49,7 +49,7 @@ UTH_SFUNC_TEST(c1, MyFunc, i, j)
 ```
 Output in **default** _verbosity_:
 ```
-Test: c1.MyFunc(i, j) -- l:<line>:
+[UTH] Test: c1.MyFunc(i, j) -- l:<line>:
 
 c1:
 Test class 1
