@@ -24,3 +24,12 @@ If you run multiple tests at the same time and one of them fails, by _default_, 
 # UTH::localExit
 UTH::localExit is the resulted **int** from a series of run unit tests.
 Local exit is paired with the use of [UTH_RUN_TEST](UTH_RUN_TEST)
+```cpp
+void SomeTests()
+{
+    // Run unit tests.
+}
+
+UTH_RUN_TEST(SomeTests());
+// UTH::localExit.
+```
