@@ -36,6 +36,8 @@ int main()
     int i = 4;
     float j = 12.11f;
 
+    UTH_EQUALS_TEST(i, j);
+
     UTH_SFUNC_TEST(TestMethod, i, j)
 
     UTH_MFUNC_TEST(c1, MemMethod, i, j)
@@ -47,7 +49,7 @@ int main()
 ```
 Output in **default** _verbosity_ level:
 ```
-Test: TestMethod(i, j)
+[UTH] Test: Sa::UTH::Equals(i, j)
 
 i:
 4
@@ -58,7 +60,18 @@ j:
 Failure
 
 
-Test: c1.MemMethod(i, j)
+[UTH] Test: TestMethod(i, j)
+
+i:
+4
+
+j:
+12.11000
+
+Failure
+
+
+[UTH] Test: c1.MemMethod(i, j)
 
 c1:
 27
@@ -72,10 +85,10 @@ j:
 Failure
 
 
-Test: MyClass::StaticMethod(i, j)
+[UTH] Test: MyClass::StaticMethod(i, j)
 Success
 
 
-Test: c1 == c2
+[UTH] Test: c1 == c2
 Success
 ```
