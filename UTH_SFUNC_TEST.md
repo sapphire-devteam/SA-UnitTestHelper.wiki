@@ -30,7 +30,7 @@ UTH_SFUNC_TEST(TestFunc(i, j))
 ```
 Output in **default** verbosity:
 ```
-Test: TestFunc(i, j) -- l:<line>:
+[UTH] Test: TestFunc(i, j) -- l:<line>:
 
 i:
 9
