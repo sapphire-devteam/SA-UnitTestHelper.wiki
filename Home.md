@@ -36,7 +36,7 @@ int main()
     int i = 4;
     float j = 12.11f;
 
-    UTH_EQUALS_TEST(i, j);
+    UTH_EQUALS_TEST(i, i);
 
     UTH_SFUNC_TEST(TestMethod, i, j)
 
@@ -49,15 +49,8 @@ int main()
 ```
 Output in **default** _verbosity_ level:
 ```
-[UTH] Test: Sa::UTH::Equals(i, j)
-
-i:
-4
-
-j:
-12.11000
-
-Failure
+[UTH] Test: Sa::UTH::Equals(i, i)
+Success
 
 
 [UTH] Test: TestMethod(i, j)
