@@ -14,7 +14,7 @@ UTH_SFUNC_TEST(TestFunc())
 ```
 Output in **default** _verbosity_:
 ```
-Test: TestFunc()
+[UTH] Test: TestFunc()
 Success
 ```
 
