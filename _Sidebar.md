@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Features](Features)
-  * [Exit](https://sapphire-devteam.github.io/SA-UnitTestHelper/wiki/UTH::Exit)
+  * [Exit](https://github.com/sapphire-devteam/SA-UnitTestHelper/wiki/UTH::Exit)
   * [Verbosity](https://sapphire-devteam.github.io/SA-UnitTestHelper/wiki/UTH::verbosity)
   * [UTH_EQUALS_TEST](UTH_EQUALS_TEST)
   * [UTH_SFUNC_TEST](UTH_SFUNC_TEST)
