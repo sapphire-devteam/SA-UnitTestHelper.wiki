@@ -49,11 +49,11 @@ int main()
 ```
 Output in **default** _verbosity_ level:
 ```
-[UTH] Test: Sa::UTH::Equals(i, i)
+[UTH] Test: Sa::UTH::Equals(i, i) -- l:<line>:
 Success
 
 
-[UTH] Test: TestMethod(i, j)
+[UTH] Test: TestMethod(i, j) -- l:<line>:
 
 i:
 4
@@ -64,7 +64,7 @@ j:
 Failure
 
 
-[UTH] Test: c1.MemMethod(i, j)
+[UTH] Test: c1.MemMethod(i, j) -- l:<line>:
 
 c1:
 27
@@ -78,10 +78,10 @@ j:
 Failure
 
 
-[UTH] Test: MyClass::StaticMethod(i, j)
+[UTH] Test: MyClass::StaticMethod(i, j) -- l:<line>:
 Success
 
 
-[UTH] Test: c1 == c2
+[UTH] Test: c1 == c2 -- l:<line>:
 Success
 ```
