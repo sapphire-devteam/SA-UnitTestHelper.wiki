@@ -5,6 +5,7 @@ List of the features provided by SA-UnitTestHelper.hpp
 - [Verbosity](Verbosity)
 - [Groups](Groups)
 - [Callbacks](Callbacks)
+  - [UserData](UserData)
   - [TitleCB](TitleCB)
   - [ParamsCB](ParamsCB)
   - [ResultCB](ResultCB)
