@@ -1,8 +1,8 @@
 # Definition
 
-UTH_SFUNC_TEST is the **macro** used to test a static _function_:
+SA_UTH_SFUNC is the **macro** used to test a static _function_:
 ```cpp
-UTH_SFUNC_TEST(_func, ...)
+SA_UTH_SFUNC(_func, ...)
 ```
 
 # How to use
@@ -10,7 +10,7 @@ UTH_SFUNC_TEST(_func, ...)
 ```cpp
 bool TestFunc() { return true; }
 
-UTH_SFUNC_TEST(TestFunc())
+SA_UTH_SFUNC(TestFunc())
 ```
 Output in **default** _verbosity_:
 ```
@@ -20,13 +20,13 @@ Success
 
 ## Variadic Parameters
 
-UTH_SFUNC_TEST can also be used with **params** and will output each param with their **names** and **values** in **default** _verbosity_ before the test result:
+SA_UTH_SFUNC can also be used with **params** and will output each param with their **names** and **values** in **default** _verbosity_ before the test result:
 ```cpp
 bool TestFunc(int _i, float _j) { return false; } // Error.
 
 int i = 9;
 float j = 1.25f
-UTH_SFUNC_TEST(TestFunc(i, j))
+SA_UTH_SFUNC(TestFunc(i, j))
 ```
 Output in **default** verbosity:
 ```
