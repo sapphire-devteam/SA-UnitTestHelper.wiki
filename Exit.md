@@ -11,13 +11,13 @@ int main()
 }
 ```
 
-UTH::Exit is set to 1 when **at least one test** has failed.
+UTH::exit is set to 1 when **at least one test** has failed.
 
 ## Exit on failure
 If you run multiple tests at the same time and one of them fails, by _default_, other tests will still be run. To avoid this behavior you can use the 
-`UTH_EXIT_ON_FAILURE` preprocessor, either by using the cmake option or by defining yourself `UTH_EXIT_ON_FAILURE` before including the header-file:
+`SA_UTH_EXIT_ON_FAILURE` preprocessor, either by using the cmake option or by defining yourself `SA_UTH_EXIT_ON_FAILURE` before including the header-file:
 ```cpp
-#define UTH_EXIT_ON_FAILURE 1
+#define SA_UTH_EXIT_ON_FAILURE 1
 #include "SA-UnitTestHelper.hpp"
 
 // code
