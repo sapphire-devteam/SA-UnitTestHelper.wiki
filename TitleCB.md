@@ -5,7 +5,7 @@ It can be simply set through **UTH::TitleCB** and has for arguments:
 - _const std::string&_ _funcDecl: The declaration of the function on call.
 - _unsigned int_ _lineNum: The line where the test is called.
 
-Example:
+## Example:
 ```cpp
 void MyFunc(int _x, int _y);
 void MyTitleCB(const std::string& _funcDecl, unsigned int _lineNum);
