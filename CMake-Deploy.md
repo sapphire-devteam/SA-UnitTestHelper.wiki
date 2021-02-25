@@ -11,3 +11,6 @@ cmake -B Build/Ninja/Debug -DCMAKE_BUILD_TYPE=Debug -G Ninja
 # Build project.
 cmake --build Build/Ninja/Debug --config Debug --verbose
 ```
+
+## Examples
+Deploy and test **commands** can be found in _Examples/DeployAndTest.sh_ and _Examples/DeployAndTest.bat_.
