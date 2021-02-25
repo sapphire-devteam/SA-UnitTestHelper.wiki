@@ -8,4 +8,5 @@ cd Build/Ninja/Debug
 ctest -C Debug -V
 ```
 
+## Examples
 Deploy and test **commands** can be found in _Examples/DeployAndTest.sh_ and _Examples/DeployAndTest.bat_.
