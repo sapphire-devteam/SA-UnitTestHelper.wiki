@@ -1,17 +1,17 @@
 UTH allows the creation of **group of tests**: UTH::Group.
 A group has its own exit code: _localExit_.
 
-# UTH_GROUP_TESTS
-The easiest way to run a **group of test** is to use **UTH_GROUP_TESTS**, which takes a function as parameters.
+# SA_UTH_GROUP
+The easiest way to run a **group of test** is to use **SA_UTH_GROUP**, which takes a function as parameters.
 ```cpp
 void TestGroup1()
 {
     // Some tests.
-    UTH_EQUALS_TEST(4, 4);
-    UTH_EQUALS_TEST(3, 3)
+    SA_UTH_EQUALS(4, 4);
+    SA_UTH_EQUALS(3, 3)
 }
 
-UTH_GROUP_TESTS(TestGroup1())
+SA_UTH_GROUP(TestGroup1())
 ```
 Output with **default** _verbosity_:
 ```
@@ -26,32 +26,32 @@ Success
 
 === End TestGroup1() exit with code: EXIT_SUCCESS (0) ===
 ```
-# UTH_GROUP_BEGIN / UTH_GROUP_END
-**UTH_GROUP_BEGIN** and **UTH_GROUP_END** are two macros to _manually_ define a group **start** and **end** bounds without the need of an interface function.
+# SA_UTH_GROUP_BEGIN / SA_UTH_GROUP_END
+**SA_UTH_GROUP_BEGIN** and **SA_UTH_GROUP_END** are two macros to _manually_ define a group **start** and **end** bounds without the need of an interface function.
 ```cpp
-UTH_GROUP_BEGIN(TestManualGroup);
+SA_UTH_GROUP_BEGIN(TestManualGroup);
 
-UTH_EQUALS_TEST(4, 4);
+SA_UTH_EQUALS(4, 4);
 
-UTH_GROUP_END();
+SA_UTH_GROUP_END();
 ```
 # Nested Groups
-UTH group tool also allows the creation of **nested** (or **sub**) groups with _nested calls_ of either UTH_GROUP_TESTS or UTH_GROUP_BEGIN / UTH_GROUP_END.
+UTH group tool also allows the creation of **nested** (or **sub**) groups with _nested calls_ of either SA_UTH_GROUP or SA_UTH_GROUP_BEGIN / SA_UTH_GROUP_END.
 ```cpp
 void TestGroup1()
 {
     // Some tests.
-    UTH_EQUALS_TEST(4, 5);
+    SA_UTH_EQUALS(4, 5);
 
     // Create subgroup manually with the name "TestSubGroup".
-    UTH_GROUP_BEGIN(TestSubGroup);
+    SA_UTH_GROUP_BEGIN(TestSubGroup);
 
-    UTH_EQUALS_TEST(4, 4);
+    SA_UTH_EQUALS(4, 4);
 
-    UTH_GROUP_END();
+    SA_UTH_GROUP_END();
 }
 
-UTH_GROUP_TESTS(TestGroup1())
+SA_UTH_GROUP(TestGroup1())
 ```
 Output with **default** _verbosity_:
 ```
