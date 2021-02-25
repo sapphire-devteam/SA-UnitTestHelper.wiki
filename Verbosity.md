@@ -46,7 +46,7 @@ bool TestFunc(int _i, float _j);
 int i = 4;
 float j = 6.35f
 
-UTH_SFUNC_TEST(TestFunc, i, j);
+SA_UTH_SFUNC(TestFunc, i, j);
 ```
 ## `verbosity = None`
 ```cpp
