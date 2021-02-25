@@ -1,5 +1,6 @@
+# UTH::ToString
 UTH::ToString is the method used by macros to output a **param** as a _string_.
-UTH::ToString provides a **default implementation** that tries to call the method **ToString** from an element (simplified implementation):
+UTH provides a **default implementation** that tries to call the method **ToString** from an element (simplified implementation):
 
 ```cpp
 template <typename T>
@@ -70,4 +71,4 @@ X: 3.000000    Y: 5.000000
 Failure
 ```
 
-You can find this sample of code in _main_success.cpp_ file.
+You can find this sample of code in [_main_success.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) file.
