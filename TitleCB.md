@@ -17,7 +17,7 @@ int main()
 
     int i = 4;
     int j = 8;
-    UTH_SFUNC_TEST(MyFunc(i, j)) // line 11.
+    SA_UTH_SFUNC(MyFunc(i, j)) // line 11.
 
     return UTH::exit;
 }
