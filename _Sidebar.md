@@ -2,7 +2,7 @@
 * [Features](Features)
   * [Exit](Exit)
   * [Verbosity](Verbosity)
-  * [Group](Group)
+  * [Groups](Groups)
   * [Callbacks](Callbacks)
   * [ToString](ToString)
 * [Macros](Macros)
