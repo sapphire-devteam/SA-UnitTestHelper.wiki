@@ -77,3 +77,5 @@ The use of **Groups** can be defined by the user by using [_Callbacks_](Callback
 Thrown on group begin.
 ## GroupEndCB
 Thrown on group end.
+# Examples
+Check [_main_groups.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Groups/main_groups.cpp) for example of use.
