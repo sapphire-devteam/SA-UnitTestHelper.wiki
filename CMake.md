@@ -1,28 +1,36 @@
 In order to run unit-tests using CMake, you need to set up your [**ctests**](https://cmake.org/cmake/help/latest/guide/tutorial/index.html#testing-support) inside your _CMakeList.txt_ file:
 
-## CMakeList commands
+# CMake commands
 
-First, add a new buildable executable that will run all of your tests using [add_executable](https://cmake.org/cmake/help/latest/command/add_executable.html)
-```
-add_executable(Vec2_UnitTest Source/Tests/Vec2_UnitTests.cpp)
-```
-
-Then, if it's not already called, you have to enable the tests for your project by calling [enable_testing](https://cmake.org/cmake/help/latest/command/enable_testing.html)
+First, you have to **enable the tests** for your project by calling [enable_testing](https://cmake.org/cmake/help/latest/command/enable_testing.html) if it has not been already called in your CMake tree.
 ```
 enable_testing()
 ```
 
+Then, add a new **buildable executable** that will run all of your tests using [add_executable](https://cmake.org/cmake/help/latest/command/add_executable.html)
+```
+add_executable(MyUnitTests MyUnitTests.cpp)
+```
+
+After this, you need to **link** the _SA-UnitTestHelper_, to be able to include SA-UnitTestHelper.hpp and use it, through the command [target_link_libraries](https://cmake.org/cmake/help/latest/command/target_link_libraries.html)
+```
+target_link_libraries(MyUnitTests <PRIVATE|PUBLIC> SA-UnitTestHelper)
+```
+
 Now is the time to define the _ctest_ that will run this executable using the [add_test](https://cmake.org/cmake/help/latest/command/add_test.html) command.
 ```
-add_test(NAME CVec2_UnitTest COMMAND Vec2_UnitTest --config $<CONFIGURATION> --exe $<TARGET_FILE:Vec2_UnitTest>)
+add_test(NAME CMyUnitTests COMMAND MyUnitTests --config $<CONFIGURATION> --exe $<TARGET_FILE:MyUnitTests>)
 ```
 
-Find the **whole CMakeLists.txt** in the root folder of the repository.
+## Example
+You can find examples of CMake commands for SA-UnitTestHelper integration inside CMakeLists.txt files in the Examples/<example_name> folders:
+- [Example project folder](https://github.com/sapphire-devteam/SA-UnitTestHelper/tree/main/Examples/Success)
+- [Example CMakeList](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/CMakeLists.txt)
 
 
-## Deploy
+# Deploy
 
-Once your _ctests_ are ready, you need to **deploy** your project **before** running the tests.
+Once your _ctests_ are ready, you need to **deploy** your project **before** running the tests.\
 Here are simple deploy commands using _Ninja Generator_ (see [CMake documentation](https://cmake.org/cmake/help/latest/guide/tutorial/index.html#build-and-test) for more details).
 
 ```
@@ -36,7 +44,7 @@ cmake -B Build/Ninja/Debug -DCMAKE_BUILD_TYPE=Debug -G Ninja
 cmake --build Build/Ninja/Debug --config Debug --verbose
 ```
 
-## Testing
+# Testing
 
 After deploying is finally the time to **run** our _ctests_:
 
@@ -48,4 +56,4 @@ cd Build/Ninja/Debug
 ctest -C Debug -V
 ```
 
-Deploy and test **commands** can be found in _Examples/DeployAndTest.sh_ and __Examples/DeployAndTest.bat_.
+Deploy and test **commands** can be found in _Examples/DeployAndTest.sh_ and _Examples/DeployAndTest.bat_.
