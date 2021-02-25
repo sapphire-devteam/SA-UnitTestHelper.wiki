@@ -3,6 +3,6 @@ List of the features provided by SA-UnitTestHelper.hpp
 
 - [Exit](Exit)
 - [Verbosity](Verbosity)
-- [Group](Group)
+- [Groups](Groups)
 - [Callbacks](Callbacks)
 - [ToString](ToString)
