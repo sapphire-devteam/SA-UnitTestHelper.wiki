@@ -1,7 +1,7 @@
 Even if some say _testing_ is _doubting_, it was a **wise decision** to come here. Welcome to the SA-UnitTestHelper wiki!
 
 SA-UnitTestHelper (UTH) is part of the **Sapphire tools suite** and can be used as an outside module **without dependencies**.\
-It is composed of a **single header file** that provides you a complete set of tools for easier **unit testing**.
+It is composed of a **single header file** that provides you a complete set of tools for easy **unit testing**.
 
 # Quick use demo
 ```cpp
