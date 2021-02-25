@@ -26,5 +26,8 @@ UTH::TitleCB will be called with the values:
 - _funcDecl: "MyFunc(i, j)"
 - _lineNum: 5
 
+## Value
+The **default** value of UTH::TitleCB is _UTH::Internal::DefaultTitleCB_.
+
 # Examples
 Check [_main_callbacks.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Callbacks/main_callbacks.cpp) for example of use.
