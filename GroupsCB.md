@@ -64,13 +64,13 @@ int main()
 ```
 UTH::GroupEndCB will be called first with the values:
 - _group
-  - _name: "ManualGroupTest1"
-  - _localExit: true/false
+  - name: "ManualGroupTest1"
+  - localExit: true/false
 
 And in second with the values:
 - _group
-  - _name: "GroupTest1()"
-  - _localExit: true/false
+  - name: "GroupTest1()"
+  - localExit: true/false
 
 ## Value
 The **default** value of UTH::GroupEndCB is _UTH::Internal::DefaultGroupEndCB _.
