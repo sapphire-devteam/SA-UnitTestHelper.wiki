@@ -1,6 +1,6 @@
 # Definition
 
-UTH_RUN_TEST is the macro used to run a **series of tests** grouped in a _function_. The variable UTH::localExit will be reset before starting the test and will store the result of the run series.
+UTH_RUN_TESTS is the macro used to run a **series of tests** grouped in a _function_. The variable UTH::localExit will be reset before starting the test and will store the result of the run series.
 
 ```cpp
 void MyTests()
@@ -12,7 +12,7 @@ void MyTests()
 
 int main()
 {
-    UTH_RUN_TEST(MyTests())
+    UTH_RUN_TESTS(MyTests())
 
     return UTH::exit;
 }
