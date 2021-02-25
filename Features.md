@@ -2,7 +2,7 @@
 List of the features provided by SA-UnitTestHelper.hpp
 
 - [Exit](Exit)
-- [ConsoleLog](ConsoleLog)
+- [Console Output](Console-Output)
 - [Verbosity](Verbosity)
 - [Groups](Groups)
 - [Callbacks](Callbacks)
