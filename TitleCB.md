@@ -1,7 +1,7 @@
 # TitleCB(_funcDecl, _lineNum)
 **TitleCB** is the first _callback_ called to output one test title name.
 
-It can be simply set through UTH::TitleCB and has for arguments:
+It can be simply set through **UTH::TitleCB** and has for arguments:
 - _const std::string&_ _funcDecl: The declaration of the function on call.
 - _unsigned int_ _lineNum: The line where the test is called.
 
