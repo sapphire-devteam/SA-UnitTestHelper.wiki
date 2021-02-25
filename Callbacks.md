@@ -1,4 +1,4 @@
-UTH output can be fully defined by the user through the use of **callbacks**.
+UTH output can be fully defined by the user through the use of **callbacks**:
  * [UserData](UserData)
  * [TitleCB](TitleCB)
  * [ParamsCB](ParamsCB)
