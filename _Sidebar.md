@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Features](Features)
   * [Exit](Exit)
+  * [ConsoleLog](ConsoleLog)
   * [Verbosity](Verbosity)
   * [Groups](Groups)
   * [Callbacks](Callbacks)
