@@ -1,3 +1,5 @@
+In order to run unit-tests using CMake, you need to set up your [**ctests**](https://cmake.org/cmake/help/latest/guide/tutorial/index.html#testing-support) inside your _CMakeList.txt_ file:
+
 First, you have to **enable the tests** for your project by calling [enable_testing](https://cmake.org/cmake/help/latest/command/enable_testing.html) if it has not been already called in your CMake tree.
 ```
 enable_testing()
