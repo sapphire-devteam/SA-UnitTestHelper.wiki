@@ -1,5 +1,5 @@
 # Values
-UTH::verbosity allows you to set the verbosity of the following test.
+**UTH::verbosity** allows you to set the _verbosity_ of the **following tests**.
 ```cpp
 enum Verbosity
 {
