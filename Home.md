@@ -22,7 +22,7 @@ SA_UTH_GROUP(MyGroupOfTest())
 ```
 
 # Why should I use it?
-- Quick and easy [macros](Test-Macros)
-- Automatic [console output](Console-Output)
-- [CMake](CMake) integration for **cross-platform** unit testing.
+- Quick and easy [macros](Test-Macros).
+- Automatic [console output](Console-Output).
 - Flexible [Callbacks](Callbacks) for custom integration of tests processing.
+- [CMake](CMake) integration for **cross-platform** unit testing.
