@@ -4,7 +4,7 @@
 It can be simply set through **UTH::ResultCB** and has for arguments:
 - _bool_ _pred: The predicate from the test.
 
-Example:
+## Example:
 ```cpp
 void MyFunc(int _x, int _y);
 void MyResultCB(bool _pred);
