@@ -53,7 +53,7 @@ int main()
     Vec2 v1{ 1.0f, 2.0f };
     Vec2 v2{ 3.0f, 5.0f };
 
-    UTH_FUNC_TEST(Vec2::Equals, v1, v2);
+    SA_UTH_FUNC(Vec2::Equals, v1, v2);
 }
 ```
 
