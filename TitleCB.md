@@ -1,4 +1,4 @@
-# UTH::TitleCB(_funcDecl, _lineNum)
+# TitleCB(_funcDecl, _lineNum)
 **TitleCB** is the first _callback_ called to output one test title name.
 
 It can be simply set through UTH::TitleCB and has for arguments:
