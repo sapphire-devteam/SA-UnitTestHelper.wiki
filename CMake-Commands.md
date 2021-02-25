@@ -1,5 +1,3 @@
-# CMake commands
-
 First, you have to **enable the tests** for your project by calling [enable_testing](https://cmake.org/cmake/help/latest/command/enable_testing.html) if it has not been already called in your CMake tree.
 ```
 enable_testing()
