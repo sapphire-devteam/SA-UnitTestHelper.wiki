@@ -10,6 +10,5 @@
   * [UTH_SFUNC_TEST](UTH_SFUNC_TEST)
   * [UTH_MFUNC_TEST](UTH_MFUNC_TEST)
   * [UTH_OP_TEST](UTH_OP_TEST)
-  * [UTH_RUN_TESTS](UTH_RUN_TESTS)
 * [Continuous Integration](Continuous-Integration)
   * [CMake](CMake)
