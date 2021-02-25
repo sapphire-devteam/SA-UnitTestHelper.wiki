@@ -1,87 +1,28 @@
-Welcome to the UnitTestHelper wiki!
+Welcome to the SA-UnitTestHelper wiki!
 
-UnitTestHelper is a **single header file** that provides you simple macro for easier **unit testing**.
+SA-UnitTestHelper (UTH) is part of the **Sapphire tools** and can be used as an outside module without **dependencies**.\
+It is composed of a **single header file** that provides you a complete set of tools for easier **unit testing**.
 
 # Quick use demo
-
 ```cpp
-class MyClass
-{
-public:
-    int value;
+// Run test that compares lhs and rhs using == operator.
+SA_UTH_EQUALS(lhs, rhs);
 
-    // Member method.
-    bool MemMethod(int _i, float _j) { return false; } // Error.
+// Run a test that executes a static function.
+SA_UTH_SFUNC(Vec2::Equals, v1, v2);
 
-    // Static method.
-    static bool StaticMethod(int _i, float _j) { return true; }
+// Run a test that executes a member function.
+SA_UTH_MFUNC(v1, IsEqual, v2);
 
-    // Operator.
-    bool operator==(const MyClass& _other) const { return true; }
+// Run a test that executes an operator.
+SA_UTH_OP(v1, ==, v2);
 
-    std::string ToString() const { return to_string(value); }
-};
-
-// Static method outside of class.
-bool TestMethod(int _i, float _j)
-{
-    return false; // Error
-}
-
-
-// main.cpp
-int main()
-{
-    MyClass c1 { 27 };
-    int i = 4;
-    float j = 12.11f;
-
-    UTH_EQUALS_TEST(i, i);
-
-    UTH_SFUNC_TEST(TestMethod, i, j)
-
-    UTH_MFUNC_TEST(c1, MemMethod, i, j)
-    UTH_SFUNC_TEST(MyClass::StaticMethod, i, j)
-    UTH_OP_TEST(c1, ==, c1)
-
-    return UTH::exit;
-}
+// Run a group of tests.
+SA_UTH_GROUP(MyGroupOfTest())
 ```
-Output in **default** _verbosity_ level:
-```
-[UTH] Test: Sa::UTH::Equals(i, i) -- l:<line>:
-Success
 
-
-[UTH] Test: TestMethod(i, j) -- l:<line>:
-
-i:
-4
-
-j:
-12.11000
-
-Failure
-
-
-[UTH] Test: c1.MemMethod(i, j) -- l:<line>:
-
-c1:
-27
-
-i:
-4
-
-j:
-12.11000
-
-Failure
-
-
-[UTH] Test: MyClass::StaticMethod(i, j) -- l:<line>:
-Success
-
-
-[UTH] Test: c1 == c2 -- l:<line>:
-Success
-```
+# Why should I use it?
+- Quick and easy [macros](Test-Macros)
+- Automatic [console output](Console-Output)
+- [CMake](CMake) integration for **cross-platform** unit testing.
+- Flexible [Callbacks](Callbacks) for custom integration of tests processing.
