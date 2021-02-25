@@ -1,4 +1,3 @@
-# Console Log
 UTH provides a complete **console** log output, which is _enabled_ by **default**.
 
 ## Static toggle
