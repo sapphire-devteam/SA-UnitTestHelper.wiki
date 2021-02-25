@@ -5,7 +5,7 @@
   * [Groups](Groups)
   * [Callbacks](Callbacks)
   * [ToString](ToString)
-* [Test Macros](Test Macros)
+* [Test Macros](Test-Macros)
   * [UTH_EQUALS_TEST](UTH_EQUALS_TEST)
   * [UTH_SFUNC_TEST](UTH_SFUNC_TEST)
   * [UTH_MFUNC_TEST](UTH_MFUNC_TEST)
