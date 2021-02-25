@@ -18,3 +18,6 @@
   * [SA_UTH_OP](SA_UTH_OP)
 * [Continuous Integration](Continuous-Integration)
   * [CMake](CMake)
+    * [Commands](CMake-Commands)
+    * [Deploy](CMake-Deploy)
+    * [Testing](CMake-Testing)
