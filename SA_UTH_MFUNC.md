@@ -1,8 +1,8 @@
 # Definition
 
-UTH_MFUNC_TEST is the **macro** used to test a _member function_:
+SA_UTH_MFUNC is the **macro** used to test a _member function_:
 ```cpp
-UTH_SFUNC_TEST(_caller, _func, args...)
+SA_UTH_MFUNC(_caller, _func, args...)
 ```
 
 # How to use
@@ -19,7 +19,7 @@ public:
 };
 
 MyClass c1 { "Test class 1" };
-UTH_SFUNC_TEST(c1, MyFunc)
+SA_UTH_MFUNC(c1, MyFunc)
 ```
 Output in **default** _verbosity_:
 ```
@@ -29,7 +29,7 @@ Success
 
 ## Variadic Parameters
 
-UTH_MFUNC_TEST can also be used with **params** and will output each param with their names and values before the test result:
+SA_UTH_MFUNC can also be used with **params** and will output each param with their names and values before the test result:
 ```cpp
 class MyClass
 {
@@ -45,7 +45,7 @@ MyClass c1 { "Test class 1" };
 int i = 4;
 float j = 5.2f;
 
-UTH_SFUNC_TEST(c1, MyFunc, i, j)
+SA_UTH_MFUNC(c1, MyFunc, i, j)
 ```
 Output in **default** _verbosity_:
 ```
