@@ -20,6 +20,8 @@ SA_UTH_OP(v1, ==, v2);
 // Run a group of tests.
 SA_UTH_GROUP(MyGroupOfTest())
 ```
+## Examples
+Check the [Examples/](https://github.com/sapphire-devteam/SA-UnitTestHelper/tree/main/Examples) folder for more detailed examples of use for each features.
 
 # Why should I use it?
 - Quick and easy [macros](Test-Macros).
