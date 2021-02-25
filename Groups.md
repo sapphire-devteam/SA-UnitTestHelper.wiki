@@ -72,3 +72,8 @@ Success
 === End TestGroup1() exit with code: EXIT_FAILURE (1) ===
 ```
 # Callbacks
+The use of **Groups** can be defined by the user by using [_Callbacks_](Callbacks).
+## GroupBeginCB
+Thrown on group begin.
+## GroupEndCB
+Thrown on group end.
