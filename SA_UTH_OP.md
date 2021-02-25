@@ -1,6 +1,6 @@
-UTH_OP_TEST is the **macro** used to test an _operator_:
+SA_UTH_OP is the **macro** used to test an _operator_:
 
-UTH_OP_TEST will output each param **name** and **values** in **default** _verbosity_.
+SA_UTH_OP will output each param **name** and **values** in **default** _verbosity_.
 
 ```cpp
 struct TestClass
@@ -14,8 +14,8 @@ struct TestClass
 TestClass t1{ "TestClass 1" };
 TestClass t2{ "TestClass 2" };
 
-UTH_OP_TEST(t1, ==, t2);
-UTH_OP_TEST(t1, ==, t1);
+SA_UTH_OP(t1, ==, t2);
+SA_UTH_OP(t1, ==, t1);
 ```
 Output in **default** _verbosity_:
 ```
