@@ -72,7 +72,7 @@ Success
 === End TestGroup1() exit with code: EXIT_FAILURE (1) ===
 ```
 # Callbacks
-The use of **Groups** can be defined by the user by using [_Groups Callbacks_](GroupCB).
+The user can add **custom behaviors** by using [_Groups Callbacks_](GroupCB) on group starts/ends.
 
-# Examples
+# More Examples
 Check [_main_groups.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Groups/main_groups.cpp) for example of use.
