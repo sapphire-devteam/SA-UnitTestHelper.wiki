@@ -18,7 +18,7 @@ int main()
     int j = 8;
     SA_UTH_SFUNC(MyFunc(i, j)) // line 11.
 
-    return UTH::exit;
+    SA_UTH_EXIT()
 }
 ```
 UTH::ResultCB will be called with the values:
