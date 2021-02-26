@@ -22,7 +22,7 @@ int main()
 
     UTH_GROUP_TEST(GroupTest1());
 
-    return UTH::exit;
+    SA_UTH_EXIT()
 }
 ```
 UTH::GroupBeginCB will be called first with the values:
