@@ -14,7 +14,7 @@ Enable/Disable console output by default (can be reset at runtime).
 During the [deployment](CMake-Deploy), the user can specify options within the project generation command line by adding\
 ```-D<option_name>=ON|OFF```:
 ```
-cmake -G <generator_name> -DSA_UTH_EXAMPLES=ON -DSA_EXIT_ON_FAILURE=ON
+cmake -G <generator_name> -DSA_UTH_EXAMPLES=ON -DSA_UTH_DEFAULT_CSL_LOG=OFF
 ```
 
 ## GUI
