@@ -21,3 +21,4 @@
     * [Commands](CMake-Commands)
     * [Deploy](CMake-Deploy)
     * [Testing](CMake-Testing)
+    * [Options](CMake-Options)
