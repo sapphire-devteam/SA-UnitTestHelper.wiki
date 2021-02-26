@@ -54,6 +54,8 @@ int main()
     Vec2 v2{ 3.0f, 5.0f };
 
     SA_UTH_FUNC(Vec2::Equals, v1, v2);
+
+    SA_UTH_EXIT()
 }
 ```
 
