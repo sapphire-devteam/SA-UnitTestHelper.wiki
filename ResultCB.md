@@ -3,8 +3,6 @@
 
 It can be simply set through **UTH::ResultCB** and has for arguments:
 - _bool_ _pred: The predicate from the test.
-
-## Example:
 ```cpp
 void MyFunc(int _x, int _y);
 void MyResultCB(bool _pred);
@@ -27,5 +25,5 @@ UTH::ResultCB will be called with the values:
 ## Value
 The **default** value of UTH::ResultCB is _UTH::Internal::DefaultResultCB_.
 
-# Examples
+# More Examples
 Check [_main_callbacks.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Callbacks/main_callbacks.cpp) for example of use.
