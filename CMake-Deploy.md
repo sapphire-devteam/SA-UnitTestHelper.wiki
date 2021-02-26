@@ -12,5 +12,5 @@ cmake -B Build/Ninja/Debug -DCMAKE_BUILD_TYPE=Debug -G Ninja
 cmake --build Build/Ninja/Debug --config Debug --verbose
 ```
 
-## Examples
-Deploy and test **commands** can be found in _Examples/DeployAndTest.sh_ and _Examples/DeployAndTest.bat_.
+# More Examples
+Deploy and test **commands** can be found in [_DeployAndTest.sh_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/DeployAndTest.sh) and [_DeployAndTest.bat_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/DeployAndTest.bat).
