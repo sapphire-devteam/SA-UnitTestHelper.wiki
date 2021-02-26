@@ -32,3 +32,6 @@ Failure
 [UTH] Test: t1 == t1 -- l:<line>:
 Success
 ```
+
+# More Examples
+Check [_main_success.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) or [_main_failure.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Failure/main_failure.cpp) for examples of use.
