@@ -75,3 +75,6 @@ Failure
 [UTH] Test: Sa::UTH::Equals(ftab1, ftab1, 2, FLT_EPSILON) -- l:<line>:
 Success
 ```
+
+# More Examples
+Check [_main_success.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) or [_main_failure.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Failure/main_failure.cpp) for examples of use.
