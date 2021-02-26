@@ -25,7 +25,7 @@ int main()
     int j = 8;
     SA_UTH_SFUNC(MyFunc(i, j))
 
-    return UTH::exit;
+    SA_UTH_EXIT()
 }
 ```
 UTH::MyParamCB will be called with the values:
