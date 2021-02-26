@@ -21,7 +21,7 @@ SA_UTH_OP(v1, ==, v2);
 SA_UTH_GROUP(MyGroupOfTest());
 
 // Exit code with all unit test results.
-SA_UTH_EXIT;
+SA_UTH_EXIT();
 ```
 ## Examples
 Check the [Examples/](https://github.com/sapphire-devteam/SA-UnitTestHelper/tree/main/Examples) folder for more detailed examples of use for each features.
