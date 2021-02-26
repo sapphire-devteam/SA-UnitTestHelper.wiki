@@ -5,8 +5,6 @@ It can be simply set through **UTH::GroupBeginCB** and has for arguments:
 - _const std::string&_ _name: The name of the group that begins.
 
 **GroupBeginCB** is called either by using [_UTH_GROUP_BEGIN(name)_](https://github.com/sapphire-devteam/SA-UnitTestHelper/wiki/Groups#uth_group_begin--uth_group_end) or [_UTH_GROUP_TEST(func)_](https://github.com/sapphire-devteam/SA-UnitTestHelper/wiki/Groups#uth_group_tests)
-
-## Example:
 ```cpp
 void MyGroupBeginCB(const std::string& _name);
 
@@ -42,8 +40,6 @@ It can be simply set through **UTH::GroupEndCB** and has for arguments:
 - _const Group&_ _group: The group that ends.
 
 **GroupEndCB** is called either by using [_UTH_GROUP_END()_](https://github.com/sapphire-devteam/SA-UnitTestHelper/wiki/Groups#uth_group_begin--uth_group_end) or [_UTH_GROUP_TEST(func)_](https://github.com/sapphire-devteam/SA-UnitTestHelper/wiki/Groups#uth_group_tests)
-
-## Example:
 ```cpp
 void MyGroupEndCB(const Group& _group);
 
@@ -75,5 +71,5 @@ And in second with the values:
 ## Value
 The **default** value of UTH::GroupEndCB is _UTH::Internal::DefaultGroupEndCB _.
 
-# Examples
+# More Examples
 Check [_main_callbacks.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Callbacks/main_callbacks.cpp) for example of use.
