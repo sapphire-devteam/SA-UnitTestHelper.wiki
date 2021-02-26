@@ -1,5 +1,13 @@
 CMake provides an [option](https://cmake.org/cmake/help/latest/command/option.html) service to be set by the user.
 
+# Options List
+* SA_UTH_EXAMPLES:\
+Adds UTH examples to the CMake tree (and allows the user to build them).
+* [SA_EXIT_ON_FAILURE](https://github.com/sapphire-devteam/SA-UnitTestHelper/wiki/Exit#exit-on-failure):\
+Exit code on first test failed.
+* [SA_UTH_DEFAULT_CSL_LOG](https://github.com/sapphire-devteam/SA-UnitTestHelper/wiki/Console-Output#static-toggle):\
+Enable/Disable console output by default (can be reset at runtime).
+
 # How to use
 
 ## Command Line
@@ -27,11 +35,3 @@ Now click on your _CMakeSettings.json_ to edit the options:
 After editing any options, you'll have to **reload** Visual Studio cache by clicking the link just above the option:
 
 ![vs_cmake_reload_cache](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/gh-pages/wiki/vs_cmake_reload_cache.png)
-
-# Options List
-* SA_UTH_EXAMPLES:\
-Adds UTH examples to the CMake tree (and allows the user to build them).
-* [SA_EXIT_ON_FAILURE](https://github.com/sapphire-devteam/SA-UnitTestHelper/wiki/Exit#exit-on-failure):\
-Exit code on first test failed.
-* [SA_UTH_DEFAULT_CSL_LOG](https://github.com/sapphire-devteam/SA-UnitTestHelper/wiki/Console-Output#static-toggle):\
-Enable/Disable console output by default (can be reset at runtime).
