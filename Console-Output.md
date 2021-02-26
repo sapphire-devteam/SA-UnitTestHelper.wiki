@@ -1,7 +1,7 @@
 UTH provides a complete **console** log output, which is _enabled_ by **default**.
 
 # Static toggle
-To disable the console log output **statically**, you can use the `SA_UTH_DEFAULT_CSL_LOG` preprocessor by either using the [_CMake option_](CMake-Option) or by defining yourself `SA_UTH_DEFAULT_CSL_LOG`  value before including the header-file.
+To disable the console log output **statically**, you can use the `SA_UTH_DEFAULT_CSL_LOG` preprocessor by either using the [_CMake options_](CMake-Options) or by defining yourself `SA_UTH_DEFAULT_CSL_LOG`  value before including the header-file.
 ```cpp
 #define SA_UTH_DEFAULT_CSL_LOG 0
 #include "SA-UnitTestHelper.hpp"
