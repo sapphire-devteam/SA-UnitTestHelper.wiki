@@ -20,7 +20,7 @@ Now is the time to define the _ctest_ that will run this executable using the [a
 add_test(NAME CMyUnitTests COMMAND MyUnitTests --config $<CONFIGURATION> --exe $<TARGET_FILE:MyUnitTests>)
 ```
 
-## Example
+# More Examples
 You can find examples of CMake commands for SA-UnitTestHelper integration inside CMakeLists.txt files in the Examples/<example_name> folders:
 - [Example project folder](https://github.com/sapphire-devteam/SA-UnitTestHelper/tree/main/Examples/Success)
 - [Example CMakeList](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/CMakeLists.txt)
