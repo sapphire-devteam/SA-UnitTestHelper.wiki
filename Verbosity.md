@@ -26,8 +26,6 @@ enum Verbosity
 The verbosity value UTH::verbosity works by using Verbosity levels as **flags**. The **default** value is `verbosity = Success | ParamsName | ParamsFailure`
 
 To **change** the _verbosity_ at any time, assign a new value to UTH::verbosity:
-
-### Example
 ```cpp
 // Set verbosity.
 UTH::verbosity = UTH::ParamsName | UTH::ParamsFailure;
