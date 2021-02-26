@@ -23,11 +23,12 @@ SA_UTH_GROUP(MyGroupOfTest());
 // Exit code with all unit test results.
 SA_UTH_EXIT();
 ```
-## Examples
-Check the [Examples/](https://github.com/sapphire-devteam/SA-UnitTestHelper/tree/main/Examples) folder for more detailed examples of use for each features.
 
 # Why should I use it?
 - Quick and easy [macros](Test-Macros).
 - Automatic [console output](Console-Output).
 - Flexible [Callbacks](Callbacks) for custom integration of tests processing.
 - [CMake](CMake) integration for **cross-platform** unit testing.
+
+# More Examples
+Check the [Examples/](https://github.com/sapphire-devteam/SA-UnitTestHelper/tree/main/Examples) folder for more detailed examples of use for each features.
