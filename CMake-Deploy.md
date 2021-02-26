@@ -19,7 +19,7 @@ Another easy way to deal with deployment is by using [CMake-GUI](https://cmake.o
 
 Click **Generate** after specifying your **source code** and **binaries built** folders and then the [options](CMake-Options) to be edited will be shown.
 
-![[cmake-gui_options]](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/gh-pages/wiki/cmake-gui_options.png)
+![cmake-gui_options](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/gh-pages/wiki/cmake-gui_options.png)
 
 The change of any options needs to be followed by **Configure** and **Generate** again.\
 Then use the **Open Project** button to build your project by using the **selected IDE**.
