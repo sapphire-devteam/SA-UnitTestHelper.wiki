@@ -17,6 +17,6 @@ int main()
 
     // Run tests.
 
-    return UTH::exit;
+    SA_UTH_EXIT()
 }
 ```
