@@ -12,8 +12,9 @@ cmake -B Build/Ninja/Debug -DCMAKE_BUILD_TYPE=Debug -G Ninja
 cmake --build Build/Ninja/Debug --config Debug --verbose
 ```
 
-# Options
-The user can specify [options](CMake-Options) during the project generation command (cmake -G).
+## GUI
+Another easy way to deal with deployment is by using [CMake-GUI](https://cmake.org/cmake/help/latest/manual/cmake-gui.1.html?highlight=gui) using the command ```cmake-gui.exe .``` in the root folder.\
+Click **Generate** after specifying your **source code** and **binaries built** folders and then the [options](CMake-Options) to be edited will be shown.
 
 # More Examples
 Deploy and test **commands** can be found in [_DeployAndTest.sh_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/DeployAndTest.sh) and [_DeployAndTest.bat_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/DeployAndTest.bat).
