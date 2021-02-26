@@ -26,6 +26,8 @@ enum Verbosity
 The verbosity value UTH::verbosity works by using Verbosity levels as **flags**. The **default** value is `verbosity = Success | ParamsName | ParamsFailure`
 
 To **change** the _verbosity_ at any time, assign a new value to UTH::verbosity:
+
+### Example
 ```cpp
 // Set verbosity.
 UTH::verbosity = UTH::ParamsName | UTH::ParamsFailure;
@@ -123,5 +125,5 @@ j:
 Failure
 ```
 
-# Examples
+# More Examples
 Check [_main_success.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) and [_main_failure.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Failure/main_failure.cpp) for more example of use.
