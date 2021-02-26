@@ -18,7 +18,7 @@ SA_UTH_MFUNC(v1, IsEqual, v2);
 SA_UTH_OP(v1, ==, v2);
 
 // Run a group of tests.
-SA_UTH_GROUP(MyGroupOfTest())
+SA_UTH_GROUP(MyGroupOfTest());
 
 // Exit code with all unit test results.
 SA_UTH_EXIT
