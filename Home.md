@@ -6,7 +6,7 @@ It is composed of a **single header file** that provides you a complete set of t
 # Quick use demo
 ```cpp
 // Init tools for unit testing.
-SA_UTH_INIT()
+SA_UTH_INIT();
 
 // Run test that compares lhs and rhs using == operator.
 SA_UTH_EQUALS(lhs, rhs);
@@ -29,6 +29,7 @@ SA_UTH_EXIT();
 
 # Why should I use it?
 - Quick and easy [macros](Test-Macros).
+- Set of useful tools: [ToString](ToString), [Random](Random)...
 - Automatic [console output](Console-Output).
 - Flexible [Callbacks](Callbacks) for custom integration of tests processing.
 - [CMake](CMake) integration for **cross-platform** unit testing.
