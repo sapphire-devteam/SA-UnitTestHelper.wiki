@@ -12,3 +12,4 @@ List of the features provided by SA-UnitTestHelper.hpp
   - [ResultCB](ResultCB)
   - [GroupsCB](GroupsCB)
 - [ToString](ToString)
+- [Random](Random)
