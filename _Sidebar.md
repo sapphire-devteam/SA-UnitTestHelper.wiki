@@ -11,6 +11,7 @@
     * [ResultCB](ResultCB)
     * [GroupsCB](GroupsCB)
   * [ToString](ToString)
+  * [Random](Random)
 * [Test Macros](Test-Macros)
   * [SA_UTH_EQUALS](SA_UTH_EQUALS)
   * [SA_UTH_SFUNC](SA_UTH_SFUNC)
