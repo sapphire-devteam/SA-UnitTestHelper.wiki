@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Features](Features)
   * [Init & Exit](Init-&-Exit)
-  * [Console Output](Console-Output)
+  * [Log Output](Log-Output)
   * [Verbosity](Verbosity)
   * [Groups](Groups)
   * [Callbacks](Callbacks)
