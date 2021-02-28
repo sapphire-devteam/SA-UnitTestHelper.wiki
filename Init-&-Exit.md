@@ -1,12 +1,25 @@
+# SA_UTH_INIT
+UTH provides a light **set of tools**, which needs to be initialized at the beginning of the program by using the macro `SA_UTH_INIT`.
+```cpp
+int main()
+{
+    SA_UTH_INIT();
+
+    // run tests.
+}
+```
+
 # SA_UTH_EXIT
 UTH::exit is the resulted **int** from all run unit tests: its value is set to 1 if **at least one test** has failed.\
 In order to be combined with your _CI_ (continuous integration) tools (ex: CMake), the macro `SA_UTH_EXIT()` should be called at the end of the **main** to generate the exiting code.
 ```cpp
 int main()
 {
+    SA_UTH_INIT();
+
     // run tests.
 
-    SA_UTH_EXIT()
+    SA_UTH_EXIT();
 }
 ```
 
