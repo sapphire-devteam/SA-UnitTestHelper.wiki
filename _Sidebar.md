@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Features](Features)
-  * [Exit](Exit)
+  * [Init & Exit](Init-&-Exit)
   * [Console Output](Console-Output)
   * [Verbosity](Verbosity)
   * [Groups](Groups)
