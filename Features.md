@@ -1,7 +1,7 @@
 # Overview:
 List of the features provided by SA-UnitTestHelper.hpp
 
-- [Exit](Exit)
+- [Init & Exit](Init-&-Exit)
 - [Console Output](Console-Output)
 - [Verbosity](Verbosity)
 - [Groups](Groups)
