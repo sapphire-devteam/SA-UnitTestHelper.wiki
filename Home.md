@@ -5,6 +5,9 @@ It is composed of a **single header file** that provides you a complete set of t
 
 # Quick use demo
 ```cpp
+// Init tools for unit testing.
+SA_UTH_INIT()
+
 // Run test that compares lhs and rhs using == operator.
 SA_UTH_EQUALS(lhs, rhs);
 
