@@ -1,6 +1,9 @@
 # SA_UTH_OP
 SA_UTH_OP is the **macro** used to test an _operator_:
-```
+
+## Signature
+
+```cpp
 SA_UTH_OP(_lhs, _op, _rhs)
 ```
 
@@ -32,7 +35,15 @@ TestClass 2
 ```
 
 # SA_UTH_ROP
-SA_UTH_ROP is the variant **macro** used to test an operator with a **return value**:
+SA_UTH_ROP is the variant **macro** used to test an operator with a **return value**.
+
+## Signature
+
+```cpp
+SA_UTH_ROP(_res, _lhs, _op, _rhs)
+```
+
+## Simple Use
 
 ```cpp
 struct TestClass
