@@ -50,10 +50,12 @@ std::string UTH::ToString<Vec2>(const Vec2& _elem)
 
 int main()
 {
+    SA_UTH_INIT();
+
     Vec2 v1{ 1.0f, 2.0f };
     Vec2 v2{ 3.0f, 5.0f };
 
-    SA_UTH_FUNC(Vec2::Equals, v1, v2);
+    SA_UTH_SF(Vec2::Equals, v1, v2);
 
     SA_UTH_EXIT()
 }
@@ -62,16 +64,12 @@ int main()
 Output in **default** _verbosity_:
 
 ```
-Test: Vec2::Equals(v1, v2)
-
+[SA-UTH] Failure: Vec2::Equals(v1, v2) -- l<line>
 v1
 X: 1.000000    Y: 2.000000
-
 v2
 X: 3.000000    Y: 5.000000
-
-Failure
 ```
 
 # More Examples
-Check [_main_success.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) or [_main_failure.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Failure/main_failure.cpp) for examples of use.
+Check [main_success.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) or [main_failure.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Failure/main_failure.cpp) for examples of use.
