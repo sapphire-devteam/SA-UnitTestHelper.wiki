@@ -18,6 +18,19 @@ enum Verbosity
     /// Output params' value on success.
     ParamsSuccess = 1 << 3,
 
+    /// Output group start.
+    GroupStart = 1 << 4,
+
+    /// Output group exit result.
+    GroupExit = 1 << 5,
+
+
+    /// Light verbosity value.
+    Light = ParamsName | ParamsFailure | GroupExit,
+
+    /// Default verbosity value.
+    Default = Success | ParamsName | ParamsFailure | GroupStart | GroupExit,
+
     /// Maximum verbosity level (all flags set).
     Max = 0xFF
 };
@@ -46,81 +59,70 @@ bool TestFunc(int _i, float _j);
 int i = 4;
 float j = 6.35f
 
-SA_UTH_SFUNC(TestFunc, i, j);
+SA_UTH_SF(TestFunc, i, j);
 ```
+
 ## `verbosity = None`
+
 ```cpp
 // Success.
 
 // Failure.
-Test: TestFunc(i, j) -- l:<line>:
-Failure
+[SA-UTH] Failure: TestFunc(i, j) -- l:<line>
 ```
+
 ## `verbosity = Success`
+
 ```cpp
 // Success.
-Test: TestFunc(i, j) -- l:<line>:
-Success
+[SA-UTH] Success: TestFunc(i, j) -- l:<line>
 
 // Failure.
-Test: TestFunc(i, j) -- l:<line>:
-Failure
+[SA-UTH] Failure: TestFunc(i, j) -- l:<line>
 ```
+
 ## `verbosity = Success | ParamsFailure`
+
 ```cpp
 // Success
-Test: TestFunc(i, j) -- l:<line>:
-Success
+[SA-UTH] Success: TestFunc(i, j) -- l:<line>
 
 // Failure
-Test: TestFunc(i, j) -- l:<line>:
-
+[SA-UTH] Failure: TestFunc(i, j) -- l:<line>
 4
-
 6.35000
-
-Failure
 ```
+
 ## `verbosity = Success | ParamsName | ParamsFailure` (default)
+
 ```cpp
 // Success
-Test: TestFunc(i, j) -- l:<line>:
-Success
+[SA-UTH] Success: TestFunc(i, j) -- l:<line>
 
 // Failure
-Test: TestFunc(i, j) -- l:<line>:
-
+[SA-UTH] Failure: TestFunc(i, j) -- l:<line>:
 i:
 4
-
 j:
 6.35000
-
-Failure
 ```
+
 ## `verbosity = Max`
+
 ```cpp
 // Success
-Test: TestFunc(i, j) -- l:<line>:
-
+[SA-UTH] Success: TestFunc(i, j) -- l:<line>
 i:
 4
-
 j:
 6.35000
-
-Success
 
 // Failure
-Test: TestFunc(i, j) -- l:<line>:
-
+[SA-UTH] Failure: TestFunc(i, j) -- l:<line>
 i:
 4
-
 j:
 6.35000
-
-Failure
 ```
 
 # More Examples
