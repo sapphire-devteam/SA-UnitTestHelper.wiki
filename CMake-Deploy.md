@@ -25,4 +25,4 @@ The change of any options needs to be followed by **Configure** and **Generate**
 Then use the **Open Project** button to build your project by using the **selected IDE**.
 
 # More Examples
-Deploy and test **commands** can be found in [_DeployAndTest.sh_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/DeployAndTest.sh) and [_DeployAndTest.bat_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/DeployAndTest.bat).
+Deploy and test **commands** can be found in [DeployAndTest.sh](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/DeployAndTest.sh) and [DeployAndTest.bat](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/DeployAndTest.bat).
