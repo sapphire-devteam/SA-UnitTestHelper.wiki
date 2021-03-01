@@ -9,6 +9,8 @@ void MyResultCB(bool _pred);
 
 int main()
 {
+    SA_UTH_INIT();
+
     // Set callback.
     UTH::ResultCB = MyResultCB;
 
