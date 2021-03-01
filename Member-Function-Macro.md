@@ -1,5 +1,7 @@
 # SA_UTH_MF
 SA_UTH_MF is the **macro** used to test a _member function_:
+
+## Signature
 ```cpp
 SA_UTH_MF(_caller, _func, args...)
 ```
@@ -56,7 +58,12 @@ j:
 ```
 
 # SA_UTH_RMF
-SA_UTH_RMF is the variant **macro** used to test a _member function_ with a **return value**:
+SA_UTH_RMF is the variant **macro** used to test a _member function_ with a **return value**.
+
+## Signature
+```cpp
+SA_UTH_RFM(_res, _caller, _func, args...)
+```
 
 ```cpp
 class MyClass
@@ -75,8 +82,8 @@ int j = 6;
 const int successRes = 10;
 const int failureRes = 4;
 
-SA_UTH_RMF(c1, MyFunc, i, j, successRes);
-SA_UTH_RMF(c1, MyFunc, i, j, failureRes);
+SA_UTH_RMF(successRes, c1, MyFunc, i, j);
+SA_UTH_RMF(failureRes, c1, MyFunc, i, j);
 ```
 Output in **default** _verbosity_:
 ```
