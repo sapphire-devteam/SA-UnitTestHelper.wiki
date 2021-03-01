@@ -88,7 +88,7 @@ i:
 4
 j:
 6
-c1.MyFunc(i, j):
+c1.MyFunc():
 10
 failureRes:
 4
