@@ -1,6 +1,8 @@
 # SA_UTH_SF 
 
-SA_UTH_SF is the **macro** used to test a static _function_:
+SA_UTH_SF is the **macro** used to test a static _function_.
+
+## Signature
 ```cpp
 SA_UTH_SF(_func, ...)
 ```
@@ -36,7 +38,14 @@ j:
 ```
 
 # SA_UTH_RSF
-SA_UTH_RSF is the variant **macro** used to test a static _function_ with a **return value**:
+SA_UTH_RSF is the variant **macro** used to test a static _function_ with a **return value**
+
+## Signature
+```cpp
+SA_UTH_RSF(_res, _func, ...)
+```
+
+## Simple use
 ```cpp
 int AddFunc(int _i, int _j) { return i + j; }
 
@@ -45,8 +54,8 @@ int j = 1;
 const int successRes = 10;
 const int failureRes = 4;
 
-SA_UTH_RSF(AddFunc, successRes , i, j);
-SA_UTH_RSF(AddFunc, failureRes , i, j);
+SA_UTH_RSF(successRes , AddFunc, i, j);
+SA_UTH_RSF(failureRes, AddFunc, i, j);
 ```
 Output in **default** _verbosity_:
 ```
