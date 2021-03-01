@@ -29,8 +29,5 @@ int main()
 UTH::MyParamCB will be called with the values:
 - _params: { { "i", "4" }, { "j", "8" } }
 
-## Value
-The **default** value of UTH::ParamCB is _UTH::Internal::DefaultParamCB_.
-
 # More Examples
 Check [_main_callbacks.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Callbacks/main_callbacks.cpp) for example of use.
