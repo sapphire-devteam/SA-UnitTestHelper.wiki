@@ -54,75 +54,92 @@ UTH::verbosity &= ~UTH::Success;
 
 Let's see the different outputs from verbosity using this sample code:
 ```cpp
-bool TestFunc(int _i, float _j);
+void GroupTest()
+{
+    bool TestFunc(int _i, float _j);
 
-int i = 4;
-float j = 6.35f
+    int i = 4;
+    float j = 6.35f
 
-SA_UTH_SF(TestFunc, i, j);
+    SA_UTH_SF(TestFunc, i, j);
+}
+
+SA_UTH_GP(GroupTest())
 ```
 
-## `verbosity = None`
+## verbosity = Default (Success | ParamsName | ParamsFailure | GroupStart | GroupExit)
+### Success
+```
+[SA-UTH] Group: GroupTest()
+    [SA-UTH] Success: TestFunc(i, j) -- l:<line>
+[SA-UTH] Group: GroupTest() exit with code: EXIT_SUCCESS (0)
+```
+### Failure
+```
+[SA-UTH] Group: GroupTest()
+    [SA-UTH] Failure: TestFunc(i, j) -- l:<line>
+    i:
+    4
+    j:
+    6.35
+[SA-UTH] Group: GroupTest() exit with code: EXIT_FAILURE (1)
+```
 
-```cpp
+## verbosity = Light (ParamsName | ParamsFailure | GroupExit)
+### Success
+```
+[SA-UTH] Group: GroupTest() exit with code: EXIT_SUCCESS (0)
+```
+### Failure
+```
+[SA-UTH] Group: GroupTest()
+    [SA-UTH] Failure: TestFunc(i, j) -- l:<line>
+    i:
+    4
+    j:
+    6.35
+[SA-UTH] Group: GroupTest() exit with code: EXIT_FAILURE (1)
+```
+
+## verbosity = None
+```
 // Success.
-
-// Failure.
-[SA-UTH] Failure: TestFunc(i, j) -- l:<line>
-```
-
-## `verbosity = Success`
-
-```cpp
-// Success.
-[SA-UTH] Success: TestFunc(i, j) -- l:<line>
-
-// Failure.
-[SA-UTH] Failure: TestFunc(i, j) -- l:<line>
-```
-
-## `verbosity = Success | ParamsFailure`
-
-```cpp
-// Success
-[SA-UTH] Success: TestFunc(i, j) -- l:<line>
+// No output.
 
 // Failure
 [SA-UTH] Failure: TestFunc(i, j) -- l:<line>
-4
-6.35000
 ```
 
-## `verbosity = Success | ParamsName | ParamsFailure` (default)
-
-```cpp
-// Success
-[SA-UTH] Success: TestFunc(i, j) -- l:<line>
-
-// Failure
-[SA-UTH] Failure: TestFunc(i, j) -- l:<line>:
-i:
-4
-j:
-6.35000
+## verbosity = Success
+```
+[SA-UTH] <Success|Failure>: TestFunc(i, j) -- l:<line>
 ```
 
-## `verbosity = Max`
+## verbosity = Success | ParamsFailure | ParamsSuccess
+```
+[SA-UTH] <Success|Failure>: TestFunc(i, j) -- l:<line>
+4
+6.35
+```
 
-```cpp
-// Success
-[SA-UTH] Success: TestFunc(i, j) -- l:<line>
+## verbosity = Success | ParamsName | ParamsFailure | ParamsSuccess
+```
+[SA-UTH] <Success|Failure>: TestFunc(i, j) -- l:<line>
 i:
 4
 j:
-6.35000
+6.35
+```
 
-// Failure
-[SA-UTH] Failure: TestFunc(i, j) -- l:<line>
-i:
-4
-j:
-6.35000
+## verbosity = Success | ParamsName | ParamsFailure | ParamsSuccess | GroupStart | GroupExit (Max)
+```
+[SA-UTH] Group: GroupTest()
+    [SA-UTH] <Success|Failure>: TestFunc(i, j) -- l:<line>
+    i:
+    4
+    j:
+    6.35
+[SA-UTH] Group: GroupTest() exit with code: <EXIT_SUCCESS (0)|EXIT_FAILURE (1)>
 ```
 
 # More Examples
