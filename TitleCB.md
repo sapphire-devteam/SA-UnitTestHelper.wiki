@@ -10,6 +10,8 @@ void MyTitleCB(const std::string& _funcDecl, unsigned int _lineNum);
 
 int main()
 {
+    SA_UTH_INIT();
+
     // Set callback.
     UTH::TitleCB = MyTitleCB;
 
@@ -25,4 +27,4 @@ UTH::TitleCB will be called with the values:
 - _lineNum: 5
 
 # More Examples
-Check [_main_callbacks.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Callbacks/main_callbacks.cpp) for example of use.
+Check [main_callbacks.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Callbacks/main_callbacks.cpp) for example of use.
