@@ -27,4 +27,4 @@ UTH::TitleCB will be called with the values:
 - _lineNum: 5
 
 # More Examples
-Check [main_callbacks.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Callbacks/main_callbacks.cpp) for example of use.
+See [main_callbacks.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Callbacks/main_callbacks.cpp) for examples of use.
