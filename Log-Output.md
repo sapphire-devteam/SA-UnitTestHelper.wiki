@@ -7,13 +7,13 @@ UTH provides a complete **console** and **file** log output, which is _enabled_ 
 UTH::bCslLog is the **toggle** for console output. it can be set _dynamically_ at any time:
 ```cpp
 // output in console.
-SA_UTH_SFUNC(MyFunc())
+SA_UTH_SF(MyFunc())
 
 // Disable console output.
 UTH::bCslLog = false;
 
 // Not output in console.
-SA_UTH_SFUNC(MyFunc())
+SA_UTH_SF(MyFunc())
 ```
 
 ## Static toggle
@@ -34,13 +34,13 @@ The _static toggle_ only sets the **default value** of UTH::bCslLog, which can s
 UTH::bFileLog is the **toggle** for file output. it can be set _dynamically_ at any time:
 ```cpp
 // output in file.
-SA_UTH_SFUNC(MyFunc())
+SA_UTH_SF(MyFunc())
 
 // Disable file output.
 UTH::bFileLog = false;
 
 // Not output in file.
-SA_UTH_SFUNC(MyFunc())
+SA_UTH_SF(MyFunc())
 ```
 
 ## Static toggle
