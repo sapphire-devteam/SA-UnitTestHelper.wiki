@@ -56,7 +56,7 @@ j:
 ```
 
 # SA_UTH_RMF
-SA_UTH_RMF is the variant **macro** used to test a _member function_ with a return value:
+SA_UTH_RMF is the variant **macro** used to test a _member function_ with a **return value**:
 
 ```cpp
 class MyClass
