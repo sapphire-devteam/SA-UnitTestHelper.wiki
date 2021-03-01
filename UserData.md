@@ -9,6 +9,8 @@ void MyCallback(...)
 
 int main()
 {
+    SA_UTH_INIT();
+
     MyUserData myData;
     UTH::UserData = &myData;
 
