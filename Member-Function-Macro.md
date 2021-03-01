@@ -65,6 +65,7 @@ SA_UTH_RMF is the variant **macro** used to test a _member function_ with a **re
 SA_UTH_RFM(_res, _caller, _func, args...)
 ```
 
+## Simple Use
 ```cpp
 class MyClass
 {
