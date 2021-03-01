@@ -63,4 +63,4 @@ failureRes:
 ```
 
 # More Examples
-Check [main_success.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) or [main_failure.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Failure/main_failure.cpp) for examples of use.
+See [main_macro_sfunc.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/MacroSFunc/main_macro_sfunc.cpp), [main_success.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) or [main_failure.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Failure/main_failure.cpp) for examples of use.
