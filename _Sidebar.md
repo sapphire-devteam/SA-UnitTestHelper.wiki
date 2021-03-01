@@ -15,7 +15,7 @@
 * [Test Macros](Test-Macros)
   * [Equals](Equals-Macro)
   * [Static Function](Static-Function-Macro)
-  * [SA_UTH_MFUNC](SA_UTH_MFUNC)
+  * [Member Function](Member-Function-Macro)
   * [SA_UTH_OP](SA_UTH_OP)
 * [Continuous Integration](Continuous-Integration)
   * [CMake](CMake)
