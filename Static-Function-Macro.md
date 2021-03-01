@@ -9,7 +9,7 @@ SA_UTH_SF(_func, ...)
 ```cpp
 bool TestFunc() { return true; }
 
-SA_UTH_SF(TestFunc)
+SA_UTH_SF(TestFunc);
 ```
 Output in **default** _verbosity_:
 ```
@@ -24,7 +24,7 @@ bool TestFunc(int _i, float _j) { return false; } // Error.
 
 int i = 9;
 float j = 1.25f;
-SA_UTH_SF(TestFunc, i, j)
+SA_UTH_SF(TestFunc, i, j);
 ```
 Output in **default** _verbosity_:
 ```
@@ -45,8 +45,8 @@ int j = 1;
 const int successRes = 10;
 const int failureRes = 4;
 
-SA_UTH_RSF(AddFunc, successRes , i, j)
-SA_UTH_RSF(AddFunc, failureRes , i, j)
+SA_UTH_RSF(AddFunc, successRes , i, j);
+SA_UTH_RSF(AddFunc, failureRes , i, j);
 ```
 Output in **default** _verbosity_:
 ```
