@@ -54,8 +54,8 @@ struct TestClass
 
 const int successRes = 10;
 const int failureRes = 2;
-SA_UTH_OP(t1, +, t2, successRes);
-SA_UTH_OP(t1, +, t2, failureRes);
+SA_UTH_OP(successRes, t1, +, t2);
+SA_UTH_OP(failureRes, t1, +, t2);
 ```
 Output in **default** _verbosity_:
 ```
