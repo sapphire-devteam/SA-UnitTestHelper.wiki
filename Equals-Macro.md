@@ -1,8 +1,10 @@
 # SA_UTH_EQ
 
-SA_UTH_EQ is the **default macro** used for unit tests to test equality:
+SA_UTH_EQ is the **default macro** used for unit tests to test equality.
+
+## Signature
 ```cpp
-SA_UTH_EQ(__lhs, _rhs, ...)
+SA_UTH_EQ(__lhs, _rhs, _args...)
 ```
 
 ## Simple use
