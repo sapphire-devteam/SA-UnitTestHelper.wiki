@@ -12,15 +12,17 @@ void GroupTest1();
 
 int main()
 {
+    SA_UTH_INIT();
+
     // Set callback.
     UTH::GroupBeginCB = MyGroupBeginCB;
 
-    UTH_GROUP_BEGIN(ManualGroupTest1);
-    UTH_GROUP_END();
+    SA_UTH_GPB(ManualGroupTest1);
+    SA_UTH_GPE();
 
-    UTH_GROUP_TEST(GroupTest1());
+    SA_UTH_GP(GroupTest1());
 
-    SA_UTH_EXIT()
+    SA_UTH_EXIT();
 }
 ```
 UTH::GroupBeginCB will be called first with the values:
@@ -28,9 +30,6 @@ UTH::GroupBeginCB will be called first with the values:
 
 And in second with the values:
 - _name: "GroupTest1()"
-
-## Value
-The **default** value of UTH::GroupBeginCB is _UTH::Internal::DefaultGroupBeginCB _.
 
 
 # GroupEndCB(_group)
@@ -47,15 +46,17 @@ void GroupTest1();
 
 int main()
 {
+    SA_UTH_INIT();
+
     // Set callback.
     UTH::GroupEndCB = MyGroupEndCB;
 
-    UTH_GROUP_BEGIN(ManualGroupTest1);
-    UTH_GROUP_END();
+    SA_UTH_GPB(ManualGroupTest1);
+    SA_UTH_GPE();
 
-    UTH_GROUP_TEST(GroupTest1());
+    SA_UTH_GP(GroupTest1());
 
-    return UTH::exit;
+    SA_UTH_EXIT();
 }
 ```
 UTH::GroupEndCB will be called first with the values:
@@ -67,9 +68,6 @@ And in second with the values:
 - _group
   - name: "GroupTest1()"
   - localExit: true/false
-
-## Value
-The **default** value of UTH::GroupEndCB is _UTH::Internal::DefaultGroupEndCB _.
 
 # More Examples
 Check [_main_callbacks.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Callbacks/main_callbacks.cpp) for example of use.
