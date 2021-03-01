@@ -63,4 +63,4 @@ Output with **default** _verbosity_:
 The user can add **custom behaviors** by using [_Groups Callbacks_](GroupsCB) on group starts/ends.
 
 # More Examples
-Check [_main_groups.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Groups/main_groups.cpp) for example of use.
+Check [main_groups.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Groups/main_groups.cpp) for example of use.
