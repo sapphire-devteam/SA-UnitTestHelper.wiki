@@ -16,7 +16,7 @@
   * [Equals](Equals-Macro)
   * [Static Function](Static-Function-Macro)
   * [Member Function](Member-Function-Macro)
-  * [SA_UTH_OP](SA_UTH_OP)
+  * [Operator](Operator-Macro)
 * [Continuous Integration](Continuous-Integration)
   * [CMake](CMake)
     * [Commands](CMake-Commands)
