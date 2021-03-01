@@ -38,7 +38,7 @@ j:
 # SA_UTH_RSF
 SA_UTH_RSF is the variant **macro** used to test a static _function_ with a return value:
 ```cpp
-int AddFunc(int _i, int _j) { return i + j; } // Error.
+int AddFunc(int _i, int _j) { return i + j; }
 
 int i = 9;
 int j = 1;
