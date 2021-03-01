@@ -14,7 +14,7 @@
   * [Random](Random)
 * [Test Macros](Test-Macros)
   * [Equals](Equals-Macro)
-  * [SA_UTH_SFUNC](SA_UTH_SFUNC)
+  * [Static Function](Static-Function-Macro)
   * [SA_UTH_MFUNC](SA_UTH_MFUNC)
   * [SA_UTH_OP](SA_UTH_OP)
 * [Continuous Integration](Continuous-Integration)
