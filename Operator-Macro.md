@@ -1,4 +1,4 @@
-#SA_UTH_OP
+# SA_UTH_OP
 SA_UTH_OP is the **macro** used to test an _operator_:
 ```
 SA_UTH_OP(_lhs, _op, _rhs)
