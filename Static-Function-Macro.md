@@ -4,7 +4,7 @@ SA_UTH_SF is the **macro** used to test a static _function_.
 
 ## Signature
 ```cpp
-SA_UTH_SF(_func, ...)
+SA_UTH_SF(_func, _args...)
 ```
 
 ## Simple use
@@ -42,7 +42,7 @@ SA_UTH_RSF is the variant **macro** used to test a static _function_ with a **re
 
 ## Signature
 ```cpp
-SA_UTH_RSF(_res, _func, ...)
+SA_UTH_RSF(_res, _func, _args...)
 ```
 
 ## Simple use
