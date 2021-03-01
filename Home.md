@@ -35,4 +35,7 @@ SA_UTH_EXIT();
 - [CMake](CMake) integration for **cross-platform** unit testing.
 
 # More Examples
-Check the [Examples/](https://github.com/sapphire-devteam/SA-UnitTestHelper/tree/main/Examples) folder for more detailed examples of use for each features.
+Check the [Examples/](https://github.com/sapphire-devteam/SA-UnitTestHelper/tree/main/Examples) folder for more detailed examples of use for each features.\
+\
+Check some repositories that use **SA-UnitTestHelper** module:
+- [SA-Maths](https://github.com/sapphire-devteam/SA-Maths/tree/main/Tests/UnitTests)
