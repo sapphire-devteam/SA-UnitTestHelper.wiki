@@ -13,7 +13,7 @@
   * [ToString](ToString)
   * [Random](Random)
 * [Test Macros](Test-Macros)
-  * [SA_UTH_EQUALS](SA_UTH_EQUALS)
+  * [Equals](Equals-Macro)
   * [SA_UTH_SFUNC](SA_UTH_SFUNC)
   * [SA_UTH_MFUNC](SA_UTH_MFUNC)
   * [SA_UTH_OP](SA_UTH_OP)
