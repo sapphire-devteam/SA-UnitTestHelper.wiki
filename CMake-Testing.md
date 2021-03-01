@@ -8,5 +8,5 @@ cd Build/Ninja/Debug
 ctest -C Debug -V
 ```
 
-## Examples
-Deploy and test **commands** can be found in _Examples/DeployAndTest.sh_ and _Examples/DeployAndTest.bat_.
+# More Examples
+Deploy and test **commands** can be found in [DeployAndTest.sh](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/DeployAndTest.sh) and [DeployAndTest.bat](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/DeployAndTest.bat).
