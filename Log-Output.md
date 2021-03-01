@@ -55,4 +55,4 @@ The _static toggle_ only sets the **default value** of UTH::bFileLog, which can 
 ```
 
 # More Examples
-Check [main_callbacks.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Callbacks/main_callbacks.cpp) for example of UTH::bCslLog.
+See [main_callbacks.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Callbacks/main_callbacks.cpp) for example of UTH::bCslLog.
