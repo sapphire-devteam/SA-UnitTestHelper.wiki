@@ -1,6 +1,10 @@
+#SA_UTH_OP
 SA_UTH_OP is the **macro** used to test an _operator_:
+```
+SA_UTH_OP(_lhs, _op, _rhs)
+```
 
-SA_UTH_OP will output each param **name** and **values** in **default** _verbosity_.
+## Simple use
 
 ```cpp
 struct TestClass
@@ -19,19 +23,42 @@ SA_UTH_OP(t1, ==, t1);
 ```
 Output in **default** _verbosity_:
 ```
-[UTH] Test: t1 == t2 -- l:<line>:
-
-t1
+[SA-UTH] Failure: t1 == t2 -- l:<line>
+t1:
 TestClass 1
-
-t2
+t2:
 TestClass 2
+[SA-UTH] Success: t1 == t1 -- l:<line>
+```
 
-Failure
+# SA_UTH_ROP
+SA_UTH_ROP is the variant **macro** used to test an operator with a **return value**:
 
-[UTH] Test: t1 == t1 -- l:<line>:
-Success
+```cpp
+struct TestClass
+{
+    // Code.
+    int operator+(const TestClass& _rhs) { return 10; }
+};
+
+const int successRes = 10;
+const int failureRes = 2;
+SA_UTH_OP(t1, +, t2, successRes);
+SA_UTH_OP(t1, +, t2, failureRes);
+```
+Output in **default** _verbosity_:
+```
+[SA-UTH] Success: t1 + t2 == successRes -- l:<line>
+[SA-UTH] Failure: t1 + t1 == failureRes -- l:<line>
+t1:
+TestClass 1
+t2:
+TestClass 2
+t1 + t1:
+10
+failureRes:
+2
 ```
 
 # More Examples
-Check [_main_success.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) or [_main_failure.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Failure/main_failure.cpp) for examples of use.
+Check [main_success.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) or [main_failure.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Failure/main_failure.cpp) for examples of use.
