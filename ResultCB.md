@@ -22,8 +22,5 @@ int main()
 UTH::ResultCB will be called with the values:
 - _pred: false
 
-## Value
-The **default** value of UTH::ResultCB is _UTH::Internal::DefaultResultCB_.
-
 # More Examples
 Check [_main_callbacks.cpp_](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Callbacks/main_callbacks.cpp) for example of use.
