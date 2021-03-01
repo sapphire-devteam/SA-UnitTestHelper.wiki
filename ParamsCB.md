@@ -21,7 +21,7 @@ int main()
 
     int i = 4;
     int j = 8;
-    SA_UTH_SFUNC(MyFunc(i, j))
+    SA_UTH_SF(MyFunc(i, j))
 
     SA_UTH_EXIT()
 }
