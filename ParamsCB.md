@@ -16,6 +16,7 @@ void MyParamCB(const std::vector<Param>& _params);
 
 int main()
 {
+
     // Set callback.
     UTH::ParamCB = MyParamCB;
 
