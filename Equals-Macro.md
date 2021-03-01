@@ -9,7 +9,7 @@ SA_UTH_EQ(__lhs, _rhs, ...)
 ```cpp
 int i = 4;
 
-SA_UTH_EQ(i, i)
+SA_UTH_EQ(i, i);
 ```
 Output in **default** _verbosity_:
 ```
@@ -22,15 +22,15 @@ SA_UTH_EQ can also be used with **params** and will output each param with their
 - **uint32** _size_ used when _lhs and _rhs are pointers.
 - **T** _epsilon_ used as a threshold for equality.
 ```cpp
-float i = 4.6f
-float j = 1.25f
-SA_UTH_EQ(j, j));
-SA_UTH_EQ(j, j, FLT_EPSILON));
+float i = 4.6f;
+float j = 1.25f;
+SA_UTH_EQ(j, j);
+SA_UTH_EQ(j, j, FLT_EPSILON);
 
 float ftab1[] = { 1.45f, 8.36f, 1.247f };
 float ftab2[] = { 1.45f, 8.36f, 945.9f };
-SA_UTH_EQ(ftab1, ftab2, 3));
-SA_UTH_EQ(ftab1, ftab2, 2, FLT_EPSILON));
+SA_UTH_EQ(ftab1, ftab2, 3);
+SA_UTH_EQ(ftab1, ftab2, 2, FLT_EPSILON);
 ```
 Output in **default** verbosity:
 ```
