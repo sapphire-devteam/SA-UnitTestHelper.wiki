@@ -76,5 +76,68 @@ v2
 X: 3.000000    Y: 5.000000
 ```
 
+# UTH::Stringizer
+
+For **advanced** ToString implementation, the use of ToString template method specialization is **not enough**. That's what **UTH::Stringizer** is useful for.\
+UTH::Stringizer is the implementation called by ToString _under the hood_, which allows the use of **template class specialization**.\
+The implementation is defined by a **static** method _Value()_:
+```cpp
+template <>
+class Stringizer<MyClass>
+{
+public:
+    static std::string Value(const MyClass& _elem)
+    {
+        // implementation.
+    }
+};
+```
+
+## When to use ToString vs Stringizer
+
+For a basic implementation, ToString should be enough, but in some complex cases (such as ToString partial template specialization), the use of Stringizer is required:
+
+### Limitation of ToString Specialization:
+```cpp
+template <typename T>
+struct Vec2
+{
+    T x;
+    T y;
+};
+
+// Does not compile: partial template specialization not allowed.
+// template<typename T>
+// std::string UTH::ToString(const Vec2<T>& _elem)
+
+// Does not support Vec2<double>.
+template <>
+std::string UTH::ToString(const Vec2<float>& _elem)
+{
+    return "X: " + std::to_string(_elem.x) + "\tY: " + std::to_string(_elem.y);
+}
+
+
+UTH::ToString(MyVec2Float);
+UTH::ToString(MyVec2Double); // Vec2<double> not supported.
+```
+
+### Stringizer implementation:
+```cpp
+template <typename T>
+class Stringizer<Vec2<T>>
+{
+public:
+    static std::string Value(const Vec2<T>& _elem)
+    {
+        return "X: " + std::to_string(_elem.x) + "\tY: " + std::to_string(_elem.y);
+    }
+};
+
+// under the hood call to Stringizer<Vec2<T>>.
+UTH::ToString(MyVec2Float);
+UTH::ToString(MyVec2Double); // Supported.
+```
+
 # More Examples
 See [main_success.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) or [main_failure.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Failure/main_failure.cpp) for examples of implementation and use.
