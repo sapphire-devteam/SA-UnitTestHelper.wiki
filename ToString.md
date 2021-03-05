@@ -140,4 +140,8 @@ UTH::ToString(MyVec2Double); // Supported.
 ```
 
 # More Examples
-See [main_success.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) or [main_failure.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Failure/main_failure.cpp) for examples of implementation and use.
+- [main_success.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Success/main_success.cpp) for ToString example. 
+- [main_failure.cpp](https://github.com/sapphire-devteam/SA-UnitTestHelper/blob/main/Examples/Failure/main_failure.cpp) for Stringizer implementation (not requiered) example.
+- See [SA-Maths](https://github.com/sapphire-devteam/SA-Maths) for Stringizer (required) implementation:
+  * [Vector3 declaration](https://github.com/sapphire-devteam/SA-Maths/blob/main/Include/SA-Maths/Space/Vector3.hpp#L683)
+  * [Vector3 definition](https://github.com/sapphire-devteam/SA-Maths/blob/main/Include/SA-Maths/Space/Vector3.inl#L485)
