@@ -1,12 +1,15 @@
 # UTH::ToString
-UTH::ToString is the method used by macros to output a **param** as a _string_.
-UTH provides a **default implementation** that tries to call the method **ToString** from an element (simplified implementation):
+UTH::ToString is the method used by macros to output a **param** as a _string_.\
+UTH provides a **default implementation** that tries to call the method **ToString** from an element if there is one (pseudo code):
 
 ```cpp
 template <typename T>
 std::string UTH::ToString(const T& _elem)
 {
-    return _elem.ToString();
+    if <has_member_ToString>
+        return _elem.ToString();
+    else
+        return "";
 }
 ```
 
@@ -20,7 +23,9 @@ class MyClass
 };
 ```
 
-# Template Specialization
+If such a method is not provided, no output string will be output during testing (which makes test debugging harder).
+
+## Template Specialization
 
 If the class element **doesn't implement** such a method and you wish to **not implement** it **inside** your class, you just need to implement a **template specialization** of UTH::ToString above the tests:
 
